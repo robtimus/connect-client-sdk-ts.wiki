@@ -1,3 +1,5 @@
+`Session` objects expose all endpoints of the Worldline Connect Client API. Most of the requests and responses are identical and unmodified. The following differences exist:
+
 * [AccountOnFile](https://robtimus.github.io/connect-client-sdk-ts/interfaces/model.AccountOnFile.html):
   * Method `getLabel()` returns a label based on the label templates and attributes.
   * Method `findAttribute(key)` returns a named attribute, or `undefined` if not found.
