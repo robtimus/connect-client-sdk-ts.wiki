@@ -76,6 +76,9 @@
 * [PaymentProductFieldTooltip](https://robtimus.github.io/connect-client-sdk-ts/interfaces/model.PaymentProductFieldTooltip.html):
   * Property `image` is an object containing the path originally returned by the Worldline Connect Client API and an absolute URL starting with the asset URL. This object also supports creating URLs that specify dimensions.
 
+* [InstallmentDisplayHints](https://robtimus.github.io/connect-client-sdk-ts/interfaces/model.InstallmentDisplayHints.html):
+  * Property `logo` is an object containing the path originally returned by the Worldline Connect Client API and an absolute URL starting with the asset URL. This object also supports creating URLs that specify dimensions.
+
 * [IINDetailsResult](https://robtimus.github.io/connect-client-sdk-ts/types/model.IINDetailsResult.html):
   * Combines a [Get IIN details](https://apireference.connect.worldline-solutions.com/c2sapi/v1/en_US/json/services/getIINdetails.html) success response with input validation and an IIN-not-found response.
   * Property `status` can be used to distinguish the different result types.
